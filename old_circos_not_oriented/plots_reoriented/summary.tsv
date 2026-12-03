@@ -1,0 +1,9 @@
+genome	species	accession	size_bp	dnaA	dnaA_strand	ori_skew	ter_skew	dnaA_to_ori_bp	core, shared with outgroup	accessory	Fructobacillus-specific core	unique
+KI3B9	Fructobacillus americanaquae	GCF_024029775.1	1414204	1	+	2456	686437	2455	955	180	108	97
+ESL1138	Fructobacillus sp.	GCF_058506745.1	1384960	1	+	2478	704698	2477	945	249	99	2
+ESL1129	Fructobacillus sp.	GCF_058507945.1	1384929	1	+	2478	704678	2477	945	249	99	2
+ESL1117	Fructobacillus sp.	GCF_058508565.1	1442580	1	+	2456	703802	2455	949	251	107	1
+ESL1107	Fructobacillus sp.	GCF_058509935.1	1442529	1	+	2456	703751	2455	949	251	107	2
+ESL1105	Fructobacillus sp.	GCF_058510575.1	1443655	1	+	2456	704879	2455	952	246	109	3
+ESL1098	Fructobacillus sp.	GCF_058511285.1	1438666	1	+	2456	696522	2455	950	252	103	2
+ESL1096	Fructobacillus sp.	GCF_058511985.1	1438033	1	+	2456	695887	2455	950	253	104	2
