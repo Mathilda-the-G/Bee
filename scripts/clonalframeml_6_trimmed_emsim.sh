@@ -10,7 +10,7 @@
 
 PROJ=/nobackup/proj/disk/naiss2026-4-1938
 APPS=$PROJ/apps
-TREE=$PROJ/shared/Bee/results/iTOL/clonalframe_trees/trimmed_without_LMES_and_clade_numbers.nwk
+TREE=$PROJ/shared/Bee/results/iTOL/clonalframe_trees/trimmed_without_LMES_and_clade.nwk
 ALN=$PROJ/shared/Bee/results/progressivemauve/fructo6_core.xmfa
 
 apptainer exec -B $PROJ $APPS/clonalframeml.sif \
